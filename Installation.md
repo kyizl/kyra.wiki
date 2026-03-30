@@ -32,6 +32,6 @@ chmod +x THEBOIS-Overlay-*.AppImage
 
 ## First Launch
 
-On first launch you'll land on the **Home** screen with an empty player list. A yellow warning banner at the top will tell you the log file isn't configured — head to [First-Time Setup](First-Time-Setup) next.
+On first launch you'll land on the **Home** screen with an empty player list. A yellow warning banner at the top may tell you the log file isn't configured — head to [First-Time Setup](First-Time-Setup) next.
 
 ---
