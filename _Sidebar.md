@@ -1,0 +1,18 @@
+# 📘 User Manual
+
+- [[Home]]
+- [[Installation]]
+- [[First-Time-Setup]]
+- [[The-Interface]]
+- [[Adding-Players]]
+- [[Getting-Player-Usernames]]
+- [[Auto-Detection]]
+- [[Stats-and-Columns]]
+- [[Sorting]]
+- [[Appearance-Settings]]
+- [[Theme-Customization]]
+- [[Nick-Manager]]
+- [[Keyboard-Shortcuts]]
+- [[Discord-Rich-Presence]]
+- [[Updates]]
+- [[Troubleshooting]]
